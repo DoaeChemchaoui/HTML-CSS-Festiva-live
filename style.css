@@ -1,0 +1,100 @@
+body {
+  font-family: 'Outfit', sans-serif;
+  margin: 0;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* En-tête */
+.texte-entete {
+  text-align: center;
+  padding: 10px;
+  background: #0d6efd;
+  color: white;
+  margin: 0;
+}
+
+/* Section ticket */
+.section-ticket {
+  padding: 50px 20px;
+  background: white;
+}
+
+.conteneur {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.section-ticket h2 {
+  text-align: center;
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+
+.section-ticket p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Formulaire */
+.formulaire .champ {
+  margin-bottom: 15px;
+}
+
+.formulaire label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.formulaire input,
+.formulaire select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Bouton */
+.bouton {
+  width: 100%;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.bouton:hover {
+  background: #084bb7;
+}
+
+/* Message */
+.message {
+  display: none;
+  background: #d1e7dd;
+  color: #0f5132;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Pied */
+.pied {
+  background: #222;
+  color: #eee;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
