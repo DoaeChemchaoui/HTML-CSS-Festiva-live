@@ -83,8 +83,12 @@ https://templatemo.com/tm-583-festava-live
                                 <a class="nav-link click-scroll" href="schedule.html">Schedule</a>
                             </li>
 
-                            <li class="nav-item">
+                            <li class="nav-ite">
                                 <a class="nav-link click-scroll" href="pricing.html">Pricing</a>
+                            </li>
+
+                            <li class="nav-ite">
+                                <a class="nav-link click-scroll" href="contact.html">Contact</a>
                             </li>
     
                            
@@ -96,41 +100,34 @@ https://templatemo.com/tm-583-festava-live
             </nav>
 
 <section class="section-ticket">
-  <div class="conteneur">
-    <h2>Réservez votre place</h2>
-    <p>Remplissez le formulaire pour acheter votre ticket</p>
-
-    <form class="formulaire" action="#merci">
-      <div class="champ">
-        <label>Nom complet</label>
-        <input type="text" required>
+      <div class="conteneur">
+        <h2>Réservez votre place</h2>
+        <p>Remplissez le formulaire pour acheter votre ticket</p>
+        <form class="formulaire" action="index.html" method="get">
+          <div class="champ">
+            <label>Nom complet</label>
+            <input type="text" required>
+          </div>
+          <div class="champ">
+            <label>Email</label>
+            <input type="email" required>
+          </div>
+          <div class="champ">
+            <label>Type de ticket</label>
+            <select required>
+              <option value="">-- Choisir --</option>
+              <option value="early">Early Bird — 120 $</option>
+              <option value="normal">Standard — 240 $</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label>Nombre</label>
+            <input type="number" min="1" max="10" value="1" required>
+          </div>
+          <button type="submit" class="bouton">Acheter</button>
+        </form>
       </div>
-
-      <div class="champ">
-        <label>Email</label>
-        <input type="email" required>
-      </div>
-
-      <div class="champ">
-        <label>Type de ticket</label>
-        <select required>
-          <option value="">-- Choisir --</option>
-          <option value="early">Early Bird — 120 $</option>
-          <option value="normal">Standard — 240 $</option>
-        </select>
-      </div>
-
-      <div class="champ">
-        <label>Nombre</label>
-        <input type="number" min="1" max="10" value="1" required>
-      </div>
-
-      <button type="submit" class="bouton">Acheter</button>
-    </form>
-      <a href="index.html">Retour à l'accueil</a>
-    </div>
-  </div>
-</section>
+    </section>
 
 
 </main>
@@ -280,5 +277,4 @@ T e m p l a t e M o
 
     </body>
 </html>
-
 
