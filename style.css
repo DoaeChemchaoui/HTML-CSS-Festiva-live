@@ -1,6 +1,7 @@
 .logo-img {
   width: 70px;
   height: 70px;
+  
 }
 
 .experience-festava {
@@ -58,6 +59,7 @@ body {
   background-size: cover;
   color: white;
   border-radius: 15px;
+  margin-top: 90px;
 }
 
 .section-ticket::before {
@@ -148,9 +150,8 @@ body {
 }
 
 .contactpage-left h3 {
-  margin-top: 80px;
+  margin-top: 90px;
   margin-bottom: 30px;
-  color: #ff7f00; /* orange moderne */
   font-size: 26px;
 }
 
